@@ -1,6 +1,8 @@
 # (Zach Tristan) Izzudin Bin Mohamed Rashinudin
 
-I’m Zach, an independent software developer based in Singapore. I work under the name Kyeree Industries. I build browser interfaces and tools for small teams using JavaScript, HTML, CSS, Python and SQLite.
+**Founder & Software Developer at Kyeree Industries**
+
+I’m Zach, an independent software developer based in Singapore. I build browser interfaces and tools for small teams using JavaScript, HTML, CSS, Python and SQLite.
 
 [Browse my project portfolio](https://github.com/zach-tristan-dev/project-portfolio) · [Try the workflow examples locally](https://github.com/zach-tristan-dev/project-portfolio/blob/main/playground.html)
 
