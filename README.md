@@ -2,7 +2,7 @@
 
 **Founder & Software Developer at Kyeree Industries · Singapore**
 
-I build web interfaces and workflow tools for small teams. I like working on the moments when a routine task goes sideways, like a duplicate quote, a missed release or a draft interrupted halfway through.
+I build web interfaces and workflow tools for small teams. I focus on how people recover when a request arrives twice, a browser loses focus or a draft times out.
 
 **[Explore my portfolio](https://zach-tristan-dev.github.io/project-portfolio/)** · [Project notes](https://github.com/zach-tristan-dev/project-portfolio#more-project-notes)
 
@@ -10,17 +10,23 @@ I build web interfaces and workflow tools for small teams. I like working on the
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="middle">
       <a href="https://zach-tristan-dev.github.io/project-portfolio/playground.html"><img src="https://raw.githubusercontent.com/zach-tristan-dev/project-portfolio/main/workflow-preview.png" alt="Quote review with a duplicate event and one pending enquiry"></a>
-      <h3><a href="https://zach-tristan-dev.github.io/project-portfolio/playground.html">Workflow Playground ↗</a></h3>
+    </td>
+    <td width="50%" valign="middle">
+      <a href="https://zach-tristan-dev.github.io/input-release-lab/"><img src="https://raw.githubusercontent.com/zach-tristan-dev/input-release-lab/main/input-preview.png" alt="Input control showing the six most recent changes"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://zach-tristan-dev.github.io/project-portfolio/playground.html">Workflow Playground</a></h3>
       <p>Replay a quote, review an expiry date or recover a draft after a simulated timeout.</p>
-      <a href="https://github.com/zach-tristan-dev/project-portfolio/blob/main/playground.html">HTML &amp; JavaScript</a> · <a href="https://github.com/zach-tristan-dev/project-portfolio/blob/main/check_playground.py">Browser tests</a>
+      <a href="https://github.com/zach-tristan-dev/project-portfolio/blob/main/playground.html">Source</a> · <a href="https://github.com/zach-tristan-dev/project-portfolio/blob/main/check_playground.py">Tests</a> · <a href="https://github.com/zach-tristan-dev/project-portfolio/actions/workflows/checks.yml">Test runs</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://zach-tristan-dev.github.io/input-release-lab/"><img src="https://raw.githubusercontent.com/zach-tristan-dev/input-release-lab/main/input-preview.png" alt="Input control showing the six most recent changes"></a>
-      <h3><a href="https://zach-tristan-dev.github.io/input-release-lab/">Input Release Lab ↗</a></h3>
-      <p>Hold the pad, drag outside it and release. The event log shows how the control returns to idle.</p>
-      <a href="https://github.com/zach-tristan-dev/input-release-lab/blob/main/input.js">JavaScript</a> · <a href="https://github.com/zach-tristan-dev/input-release-lab/blob/main/test.py">Playwright tests</a>
+      <h3><a href="https://zach-tristan-dev.github.io/input-release-lab/">Input Release Lab</a></h3>
+      <p>Hold the pad, drag away and release. Check the event log to see why it returned to idle.</p>
+      <a href="https://github.com/zach-tristan-dev/input-release-lab/blob/main/input.js">Source</a> · <a href="https://github.com/zach-tristan-dev/input-release-lab/blob/main/test.py">Tests</a> · <a href="https://github.com/zach-tristan-dev/input-release-lab/actions/workflows/checks.yml">Test runs</a>
     </td>
   </tr>
 </table>
