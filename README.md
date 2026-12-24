@@ -1,6 +1,6 @@
 # (Zach Tristan) Izzudin Bin Mohamed Rashinudin
 
-I’m Zach, an independent software developer in Singapore. I build browser interfaces and tools for small teams using JavaScript, HTML, CSS, Python and SQLite.
+I’m Zach, an independent software developer based in Singapore. I work under the name Kyeree Industries. I build browser interfaces and tools for small teams using JavaScript, HTML, CSS, Python and SQLite.
 
 [Browse my project portfolio](https://github.com/zach-tristan-dev/project-portfolio) · [Try the workflow examples locally](https://github.com/zach-tristan-dev/project-portfolio/blob/main/playground.html)
 
@@ -15,5 +15,3 @@ I’m Zach, an independent software developer in Singapore. I build browser inte
 ## How I work
 
 I agree on acceptance checks, build with AI assistance and test how the interface behaves when a step is interrupted. I include source files, setup notes and a walkthrough at handover.
-
-[View my Shugo portfolio](https://www.shugoindustries.com/)
